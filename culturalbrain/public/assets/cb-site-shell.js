@@ -10,7 +10,7 @@
    if(p==='/pricing')return 'plans';
    if(p==='/resources')return 'resources';
    if(p==='/how-it-works')return 'how';
-   if(p.indexOf('/solutions/')===0)return 'solutions';
+   if(p.indexOf('/solutions/')===0||p==='/audience-research'||p==='/buyer-persona')return 'solutions';
    if(p==='/platform'&&location.hash==='#solutions')return 'solutions';
    if(p==='/platform'||p==='/cerebro'||p==='/sofia'||p==='/pulse'||p==='/learning-loop')return 'platform';
    return '';
@@ -67,6 +67,8 @@
        else link.removeAttribute('aria-current');
      });
    }
+   var jobLinks=[["/audience-research","Audience research","Investigación de audiencias"],["/buyer-persona","Buyer personas","Buyer personas"]];
+   [qs('.cb-site-explore-links'),qs('.cb-site-footer-nav')].forEach(function(container){if(!container)return;jobLinks.forEach(function(job){if(container.querySelector('a[href="'+job[0]+'"]'))return;var a=document.createElement('a');a.href=job[0];a.innerHTML='<span data-lang="en">'+job[1]+'</span><span data-lang="es">'+job[2]+'</span>';if(location.pathname.replace(/\/$/,'')===job[0])a.setAttribute('aria-current','page');container.appendChild(a);});});
    header.querySelectorAll('[data-cb-locale]').forEach(function(b){b.addEventListener('click',function(){setLanguage(b.getAttribute('data-cb-locale'));});});
    toggle.addEventListener('click',function(){var open=nav.classList.toggle('cb-site-open');toggle.setAttribute('aria-expanded',String(open));});
    nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeNav);});

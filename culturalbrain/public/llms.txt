@@ -15,6 +15,10 @@
 - [Resources](https://www.culturalbrain.net/resources): research and product resources.
 - [Plans and access](https://www.culturalbrain.net/pricing): access and guided demo information.
 
+## Professional workflows
+- [Audience research](https://www.culturalbrain.net/audience-research): audience definitions, evidence and decision implications.
+- [Buyer personas](https://www.culturalbrain.net/buyer-persona): proposed consumer profiles, evidence and validation.
+
 ## Related public sources
 - [Hispaño](https://www.hispan.io/): organization and cultural research.
 - [Methodology](https://www.hispan.io/methodology): research methodology.
